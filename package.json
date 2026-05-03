@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/14Szoftverfejleszto/Node_Crash_Course#readme",
   "dependencies": {
-    "uuid": "^8.3.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "nodemon": "^2.0.6"
